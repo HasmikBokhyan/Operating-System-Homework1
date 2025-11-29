@@ -1,0 +1,6 @@
+I learned that Git is a version control system that helps track changes in code and manage 
+different versions of a project. It lets me save snapshots of my work, go back to previous 
+versions, and collaborate without losing progress. I also learned that GitHub is an online 
+platform that hosts Git repositories, making it easy to store projects in the cloud, share 
+them with others, and work together through features like pull requests and branches. Overall, 
+Git helps manage code locally, while GitHub helps collaborate and store everything online.

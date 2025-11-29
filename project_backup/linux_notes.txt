@@ -1,0 +1,5 @@
+Linux is an operating system
+The terminal is very important
+Everything is a file
+You install software using a package manager
+Permissions matter

@@ -1,0 +1,11 @@
+Learn basic syntax of one programming language (e.g., Python, JavaScript, or Java).
+
+Understand variables and data types, and practice storing and manipulating simple data.
+
+Write simple programs using input/output, such as a calculator or a greeting program.
+
+Learn control structures like if/else statements and loops, and use them in small projects.
+
+Practice using functions to organize code and avoid repetition.
+
+Work with basic data structures such as lists/arrays and dictionaries/objects.

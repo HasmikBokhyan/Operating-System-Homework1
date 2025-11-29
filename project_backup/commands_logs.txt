@@ -1,0 +1,126 @@
+#Part 1 – File System Navigation and Structure
+#1.Create a new folder named linux_practice.
+mdir linux_practice
+#So now I have created a new folder called linux_practice
+#2.Inside it, create two folders: project and logs
+#First we should change our directory
+cd linux_practice
+mkdir project logs
+#3Inside project, create three empty files:app.txt notes.txt tasks.txt
+#First we should change our directory
+cd project
+touch app.txt notes.txt tasks.txt
+#Display your current directory path
+ls project
+#output:app.txt    notes.txt    tasks.txt
+#Display all files including hi# Part 1 – File System Navigation and Structure
+
+# 1. Create a new folder named linux_practice.
+mkdir linux_practice
+# Output: (no output)
+
+# 2. Inside it, create two folders: project and logs.
+cd linux_practice
+mkdir project logs
+# Output: (no output)
+
+# 3. Inside project, create three empty files: app.txt, notes.txt, tasks.txt
+cd project
+touch app.txt notes.txt tasks.txt
+# Output: (no output)
+
+# 4. Display your current directory path.
+pwd
+# Output: /Users/user/linux_practice/project
+
+# 5. Display all files including hidden ones with detailed information.
+ls -la
+# Output:
+# total 0
+# drwxr-xr-x   4 user  staff   128 Nov 27 17:01 .
+# drwxr-xr-x   5 user  staff   160 Nov 27 17:00 ..
+# -rw-r--r--   1 user  staff     0 Nov 27 17:01 app.txt
+# -rw-r--r--   1 user  staff     0 Nov 27 17:01 notes.txt
+# -rw-r--r--   1 user  staff     0 Nov 27 17:01 tasks.txt
+
+# 6. Inside logs, create a file called activity.log.
+cd ../logs
+touch activity.log
+# Output: (no output)
+
+# 7. Add 5 lines of random text into activity.log.
+# Used Vim to insert text: i → write → ESC → :wq
+# (Text was added inside activity.log)
+
+# 8. Display only the last 2 lines of the file.
+tail -n 2 activity.log
+# Output:
+# Say Hello
+# Have a Good day
+
+# 9. Display only the first 2 lines of the file.
+head -n 2 activity.log
+# Output:
+# Hello World
+# World Hello
+dden ones with detailed information.
+ls -la project
+#output:total 0
+drwxr-xr-x   4 user  staff   128 Nov 27 17:01 .
+drwxr-xr-x   5 user  staff   160 Nov 27 17:00 ..
+-rw-r--r--   1 user  staff     0 Nov 27 17:01 app.txt
+-rw-r--r--   1 user  staff     0 Nov 27 17:01 notes.txt
+-rw-r--r--   1 user  staff     0 Nov 27 17:01 tasks.txt
+#6.Inside logs, create a file called activity.log.
+cd ~/linux_practice/logs
+#We said to go from the top to logs folder
+touch activity.log
+#Add 5 lines of random text into activity.log.
+#for this I will use vim editor
+vim activity.log
+#then Insert i then i write the random text
+Hello World
+World Hello
+Say Hi
+Say Hello
+Have a Good day
+#Display only the last 2 lines of the file.
+tail -n 2 activity.log
+#output:Say Hello Have a Good day
+#Display only the first 2 lines of the file.
+head -n 2 activity.log
+#output:Hello World World Hello
+#Part 2 – File Editing with Editors
+#Open app.txt using a command line editor.
+nano app.txt
+#then we start writing what we want to
+I learned that Git is a version control system that helps track changes in code and manage different versions of a project. It lets me save snapshots of my work, go back to previous versions, and collaborate without losing progress. I also learned that GitHub is an online platform that hosts Git repositories, making it easy to store projects in the cloud, share them with others, and work together through features like pull requests and branches. Overall, Git helps manage code locally, while GitHub helps collaborate and store everything online.
+#then we want to save we choose ^X(to exit) and then Y so that we want to save
+#Open notes.txt using a different command line editor.
+vim notes.txt
+#First we should write I(Insert) so that we can start writing whatever we want
+Linux is an operating system
+The terminal is very important
+Everything is a file
+You install software using a package manager
+Permissions matter
+#And after editing when we want to exit but also save what we did we need to write esc then :wq
+#Part 3 – Search and Filters
+#Inside tasks.txt, write 6–8 programming goals.
+Learn basic syntax of one programming language (e.g., Python, JavaScript, or Java).
+
+Understand variables and data types, and practice storing and manipulating simple data.
+
+Write simple programs using input/output, such as a calculator or a greeting program.
+
+Learn control structures like if/else statements and loops, and use them in small projects.
+
+Practice using functions to organize code and avoid repetition.
+#Search for a specific word inside this file using terminal tools.
+grep "basic" task.txt
+Learn basic syntax of one programming language (e.g., Python, JavaScript, or Java).
+Work with basic data structures such as lists/arrays and dictionaries/objects.
+#Use a pipeline to filter and only display lines containing your keyword.
+cat task.txt | grep "simple"
+Understand variables and data types, and practice storing and manipulating simple data.
+Write simple programs using input/output, such as a calculator or a greeting program.
